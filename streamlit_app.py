@@ -70,9 +70,7 @@ def initialize_session_state():
         }
     if 'app_settings' not in st.session_state:
         st.session_state.app_settings = AppSettings()
-    
-    # Always ensure the API key is set (in case it gets reset)
-    st.session_state.app_settings.GEMINI_API_KEY = "AIzaSyBBJ5gMwH0AsuBN92G5i35-zoSEwVq5pWY"
+
 
 def get_app_components():
     """Initialize and cache application components"""
